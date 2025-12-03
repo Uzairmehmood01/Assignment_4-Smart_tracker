@@ -1,0 +1,46 @@
+name: smarttracker
+description: A Flutter app to track activities with GPS and camera
+publish_to: 'none' # private project
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  provider: ^6.0.5
+
+  # Map & Location
+  flutter_map: ^4.0.0
+  latlong2: ^0.8.1
+  geolocator: ^9.0.2
+
+  # Camera
+  camera: ^0.10.0+2
+  path_provider: ^2.0.14
+  path: ^1.8.3
+
+  # HTTP & JSON
+  http: ^0.13.6
+
+  # Local storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Flutter utilities
+  fluttertoast: ^8.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
